@@ -7,7 +7,6 @@
     "CH"
   ],
   "content_in_root": false,
-  "zip_release": true,
-  "filename": "eta_heating_ws.zip",
-  "hide_default_branch": true
+  "zip_release": false,
+  "hide_default_branch": false
 }
